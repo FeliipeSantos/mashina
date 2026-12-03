@@ -74,7 +74,7 @@ class Credentials(BaseModel):
     username: str = Field(min_length=3, max_length=64)
     password: str = Field(min_length=12, max_length=256)
     bootstrap_token: str = Field(default="", max_length=256)
-    locale: Literal["ru", "en", "de", "zh", "hi", "es", "ar", "fr"] = "ru"
+    locale: Literal["ru", "en", "de", "zh", "hi", "es", "ar", "fr", "pt"] = "ru"
 
 
 class LogoutInput(BaseModel):

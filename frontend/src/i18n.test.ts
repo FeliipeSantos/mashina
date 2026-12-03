@@ -67,7 +67,7 @@ describe("interface language", () => {
       Object.keys(demoEnglish).sort(),
     );
   });
-  for (const locale of ["zh", "hi", "es", "ar", "fr"] as const) {
+  for (const locale of ["zh", "hi", "es", "ar", "fr", "pt"] as const) {
     it(`has complete ${locale} resources and preserves user text after loading`, async () => {
       const catalog: Record<string, string> = JSON.parse(
         readFileSync(`src/locales/${locale}.json`, "utf8"),

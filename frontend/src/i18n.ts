@@ -11,6 +11,11 @@ export const localeInfo = {
   es: { name: "Español", intl: "es-ES", title: "tu garaje digital" },
   ar: { name: "العربية", intl: "ar", title: "مرآبك الرقمي" },
   fr: { name: "Français", intl: "fr-FR", title: "votre garage numérique" },
+  pt: {
+    name: "Português (Brasil)",
+    intl: "pt-BR",
+    title: "sua garagem digital",
+  },
 } as const;
 export type Locale = keyof typeof localeInfo;
 const catalogs: Partial<Record<Exclude<Locale, "ru">, Record<string, string>>> =
@@ -24,6 +29,7 @@ const loaders = {
   es: () => import("./locales/es.json"),
   ar: () => import("./locales/ar.json"),
   fr: () => import("./locales/fr.json"),
+  pt: () => import("./locales/pt.json"),
 };
 let localeRequest = 0;
 const listeners = new Set<() => void>();

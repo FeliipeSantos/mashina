@@ -6,6 +6,7 @@ import hindi from "./locales/demo.hi.json";
 import spanish from "./locales/demo.es.json";
 import arabic from "./locales/demo.ar.json";
 import french from "./locales/demo.fr.json";
+import portuguese from "./locales/demo.pt.json";
 import { getLocale } from "./i18n";
 
 // Only the isolated fictional fixture is projected. Real user records are never translated.
@@ -20,6 +21,7 @@ export function localizeDemo(state: State): State {
     es: spanish,
     ar: arabic,
     fr: french,
+    pt: portuguese,
   }[getLocale()];
   function visit(value: unknown, key = ""): unknown {
     if (key === "categories" || key === "category") return value;

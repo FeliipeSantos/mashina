@@ -281,7 +281,7 @@ class Store:
                 raw_data = dict(payload.get("data") or {})
                 if "locale" in raw_data and (
                     not isinstance(raw_data["locale"], str)
-                    or raw_data["locale"] not in {"ru", "en", "de", "zh", "hi", "es", "ar", "fr"}
+                    or raw_data["locale"] not in {"ru", "en", "de", "zh", "hi", "es", "ar", "fr", "pt"}
                 ):
                     raise ValueError("Неподдерживаемый язык интерфейса")
                 if "currency" in raw_data:

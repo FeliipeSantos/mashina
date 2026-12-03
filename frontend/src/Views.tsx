@@ -2032,6 +2032,7 @@ export function SettingsPage() {
     es: "Español",
     ar: "العربية",
     fr: "Français",
+    pt: "Português (Brasil)",
   }[getLocale()];
   function updateUnits(patch: Record<string, string>) {
     void save("settings", patch)
@@ -2165,6 +2166,7 @@ export function SettingsPage() {
                       es: "Español · ₽ · km · L",
                       ar: "العربية · ₽ · km · L",
                       fr: "Français · ₽ · km · L",
+                      pt: "Português (Brasil) · ₽ · km · L",
                     }[getLocale()]
                   : `${localeTitle} · ${currencySymbol(cur)} · ${distanceShort(dUnit)} · ${volumeShort(vUnit)} · ${consumptionShort(cUnit)}`}
               </dd>
