@@ -17,7 +17,7 @@
   },
   "Chevrolet": {
     "Aveo": ["1.4", "1.6"],
-    "Cruze": ["1.6", "1.8"],
+    "Cruze": ["1.6", "1.8", "1.4 Turbo"],
     "Lacetti": ["1.4", "1.6", "1.8"],
     "Niva": ["1.7"],
     "Bolt EV": [],
@@ -31,23 +31,55 @@
     "Spark": [],
     "Suburban": [],
     "Tahoe": [],
-    "Trailblazer": [],
+    "Trailblazer": ["2.8 Turbo Diesel", "3.6 V6"],
     "Traverse": [],
     "Trax": [],
-    "Volt": []
+    "Volt": [],
+    "Onix": ["1.0", "1.0 Turbo", "1.4"],
+    "Onix Plus": ["1.0", "1.0 Turbo"],
+    "Prisma": ["1.0", "1.4"],
+    "Celta": ["1.0", "1.4"],
+    "Classic": ["1.0"],
+    "Corsa": ["1.0", "1.4", "1.8"],
+    "Cobalt": ["1.4", "1.8"],
+    "Spin": ["1.8"],
+    "Montana": ["1.4", "1.2 Turbo"],
+    "S10": ["2.4", "2.5", "2.8 Turbo Diesel"],
+    "Tracker": ["1.0 Turbo", "1.2 Turbo", "1.4 Turbo"],
+    "Agile": ["1.4"],
+    "Astra": ["2.0"],
+    "Vectra": ["2.0", "2.4"],
+    "Meriva": ["1.4", "1.8"],
+    "Zafira": ["2.0"],
+    "Monza": ["1.8", "2.0"],
+    "Opala": ["2.5", "4.1"],
+    "Chevette": ["1.6"],
+    "Kadett": ["1.8", "2.0"],
+    "Omega": ["2.2", "3.8", "4.1"]
   },
   "Chery": {
     "Tiggo 4": ["1.5", "1.5 Turbo"],
     "Tiggo 7 Pro": ["1.5 Turbo"],
-    "Tiggo 8 Pro": ["1.6 Turbo", "2.0 Turbo"]
+    "Tiggo 8 Pro": ["1.6 Turbo", "2.0 Turbo"],
+    "Tiggo 5x": ["1.5 Turbo"],
+    "Tiggo 7": ["1.5 Turbo"],
+    "Arrizo 6": ["1.5 Turbo"],
+    "QQ": ["1.0"],
+    "Celer": ["1.5"]
   },
   "Citroën": {
-    "C3": ["1.2 PureTech"],
+    "C3": ["1.2 PureTech", "1.0", "1.6"],
     "C4": ["1.6 THP", "1.6 HDi"],
-    "C5": ["2.0 HDi"]
+    "C5": ["2.0 HDi"],
+    "C3 Aircross": ["1.0 Turbo", "1.6"],
+    "C4 Cactus": ["1.6", "1.6 THP"],
+    "C4 Lounge": ["1.6 THP", "2.0"],
+    "Xsara Picasso": ["1.6", "2.0"],
+    "Aircross": ["1.6"],
+    "Basalt": ["1.0", "1.0 Turbo"]
   },
   "Ford": {
-    "Fiesta": ["1.0 EcoBoost", "1.6"],
+    "Fiesta": ["1.0 EcoBoost", "1.6", "1.0", "1.5"],
     "Focus": ["1.6", "2.0"],
     "Mondeo": ["2.0 EcoBoost", "2.0 TDCi"],
     "Kuga": ["1.5 EcoBoost", "2.0 TDCi"],
@@ -61,8 +93,19 @@
     "Mustang": [],
     "Mustang Mach-E": [],
     "Puma": [],
-    "Ranger": [],
-    "Transit": []
+    "Ranger": ["2.2 TDCi", "3.2 TDCi", "3.0 V6 Diesel"],
+    "Transit": [],
+    "Ka": ["1.0", "1.0 TiVCT", "1.5 Sigma", "1.5 TiVCT"],
+    "Ka Sedan": ["1.0 TiVCT", "1.5 TiVCT"],
+    "EcoSport": ["1.5", "1.6", "2.0"],
+    "Courier": ["1.6"],
+    "Escort": ["1.6", "1.8"],
+    "Territory": ["1.5 EcoBoost"],
+    "Pampa": ["1.6", "1.8"],
+    "Corcel": ["1.4", "1.6"],
+    "Del Rey": ["1.6"],
+    "Belina": ["1.6"],
+    "Verona": ["1.8", "2.0"]
   },
   "Geely": {
     "Atlas": ["2.0", "2.4"],
@@ -72,29 +115,32 @@
   "Haval": {
     "F7": ["1.5 Turbo", "2.0 Turbo"],
     "Jolion": ["1.5 Turbo"],
-    "H9": ["2.0 Turbo"]
+    "H9": ["2.0 Turbo"],
+    "H6": []
   },
   "Honda": {
     "Accord": ["2.0", "2.4"],
-    "Civic": ["1.8", "1.5 Turbo"],
+    "Civic": ["1.8", "1.5 Turbo", "2.0"],
     "CR-V": ["2.0", "2.4"],
-    "City": [],
+    "City": ["1.5"],
     "CR-Z": [],
-    "Fit": [],
-    "HR-V": [],
+    "Fit": ["1.4", "1.5"],
+    "HR-V": ["1.5 Turbo", "1.8"],
     "Insight": [],
     "Jazz": [],
     "Odyssey": [],
     "Passport": [],
     "Pilot": [],
     "Prelude": [],
-    "Ridgeline": []
+    "Ridgeline": [],
+    "WR-V": ["1.5"],
+    "ZR-V": []
   },
   "Hyundai": {
     "Accent": ["1.4", "1.6"],
     "Solaris": ["1.4", "1.6"],
     "Elantra": ["1.6", "2.0"],
-    "Creta": ["1.6", "2.0"],
+    "Creta": ["1.6", "2.0", "1.0 Turbo"],
     "Tucson": ["2.0", "2.0 CRDi"],
     "Santa Fe": ["2.4", "2.2 CRDi"],
     "Bayon": [],
@@ -110,7 +156,12 @@
     "Palisade": [],
     "Santa Cruz": [],
     "Sonata": [],
-    "Venue": []
+    "Venue": [],
+    "HB20": ["1.0", "1.0 Turbo", "1.6"],
+    "HB20S": ["1.0", "1.0 Turbo", "1.6"],
+    "HB20X": ["1.6"],
+    "ix35": ["2.0"],
+    "HR": ["2.5 CRDi"]
   },
   "Kia": {
     "Rio": ["1.4", "1.6"],
@@ -124,11 +175,13 @@
     "EV9": [],
     "K5": [],
     "Niro": [],
-    "Picanto": [],
+    "Picanto": ["1.0"],
     "Seltos": [],
-    "Soul": [],
+    "Soul": ["1.6"],
     "Stinger": [],
-    "Telluride": []
+    "Telluride": [],
+    "Bongo": ["2.5"],
+    "Stonic": ["1.0 Turbo"]
   },
   "LADA": {
     "Granta": ["1.6"],
@@ -183,7 +236,8 @@
     "L200": [],
     "Mirage": [],
     "Outlander PHEV": [],
-    "Pajero Sport": []
+    "Pajero Sport": [],
+    "L200 Triton": ["2.4 Diesel", "3.2 DI-D"]
   },
   "Nissan": {
     "Almera": ["1.6"],
@@ -192,7 +246,7 @@
     "X-Trail": ["2.0", "2.5"],
     "Terrano": ["1.6", "2.0"],
     "Ariya": [],
-    "Frontier": [],
+    "Frontier": ["2.3 Turbo Diesel", "2.5"],
     "Leaf": [],
     "Maxima": [],
     "Micra": [],
@@ -202,10 +256,13 @@
     "Pathfinder": [],
     "Patrol": [],
     "Rogue": [],
-    "Sentra": [],
+    "Sentra": ["2.0"],
     "Tiida": [],
-    "Versa": [],
-    "Z": []
+    "Versa": ["1.6"],
+    "Z": [],
+    "Kicks": ["1.0 Turbo", "1.6"],
+    "March": ["1.0", "1.6"],
+    "Livina": ["1.6", "1.8"]
   },
   "Opel": {
     "Astra": ["1.4 Turbo", "1.6"],
@@ -213,9 +270,14 @@
     "Insignia": ["1.6 Turbo", "2.0 CDTI"]
   },
   "Peugeot": {
-    "208": ["1.2 PureTech"],
+    "208": ["1.2 PureTech", "1.0", "1.6"],
     "308": ["1.6 THP", "1.6 HDi"],
-    "3008": ["1.6 THP", "2.0 HDi"]
+    "3008": ["1.6 THP", "2.0 HDi"],
+    "206": ["1.0", "1.4", "1.6"],
+    "207": ["1.4", "1.6"],
+    "2008": ["1.0 Turbo", "1.6"],
+    "408": ["1.6 THP", "2.0"],
+    "Partner": ["1.6"]
   },
   "Porsche": {
     "Cayenne": ["3.0", "3.6", "4.8"],
@@ -224,11 +286,20 @@
     "911": []
   },
   "Renault": {
-    "Logan": ["1.4", "1.6"],
-    "Sandero": ["1.6"],
+    "Logan": ["1.4", "1.6", "1.0"],
+    "Sandero": ["1.6", "1.0", "1.6 SCe"],
     "Duster": ["1.6", "2.0", "1.5 dCi"],
     "Kaptur": ["1.6", "2.0"],
-    "Megane": ["1.6", "1.5 dCi"]
+    "Megane": ["1.6", "1.5 dCi"],
+    "Kwid": ["1.0"],
+    "Clio": ["1.0", "1.6"],
+    "Symbol": ["1.6"],
+    "Scenic": ["1.6", "2.0"],
+    "Fluence": ["2.0"],
+    "Oroch": ["1.3 Turbo", "1.6", "2.0"],
+    "Captur": ["1.3 Turbo", "1.6", "2.0"],
+    "Kardian": ["1.0 Turbo"],
+    "Master": ["2.3 dCi"]
   },
   "Škoda": {
     "Octavia": [
@@ -263,10 +334,10 @@
     "Model X": ["Long Range", "Plaid"]
   },
   "Toyota": {
-    "Corolla": ["1.6", "1.8 Hybrid", "2.0 Hybrid"],
+    "Corolla": ["1.6", "1.8 Hybrid", "2.0 Hybrid", "1.8", "2.0"],
     "Camry": ["2.0", "2.5", "3.5"],
     "RAV4": ["2.0", "2.5 Hybrid"],
-    "Yaris": ["1.5 Hybrid"],
+    "Yaris": ["1.5 Hybrid", "1.3", "1.5"],
     "Land Cruiser": ["4.0", "4.5 D-4D"],
     "Land Cruiser Prado": ["2.7", "4.0", "2.8 D-4D"],
     "4Runner": [],
@@ -277,7 +348,7 @@
     "Fortuner": [],
     "GR86": [],
     "Highlander": [],
-    "Hilux": [],
+    "Hilux": ["2.7", "2.8 Turbo Diesel"],
     "Matrix": [],
     "Prius": [],
     "Sequoia": [],
@@ -286,11 +357,16 @@
     "Tundra": [],
     "Venza": [],
     "Verso": [],
-    "bZ4X": []
+    "bZ4X": [],
+    "Etios": ["1.3", "1.5"],
+    "Etios Sedan": ["1.5"],
+    "Corolla Cross": ["1.8 Hybrid", "2.0"],
+    "SW4": ["2.7", "2.8 Turbo Diesel"],
+    "Bandeirante": []
   },
   "Volkswagen": {
-    "Polo": ["1.6 MPI", "1.4 TSI"],
-    "Golf": ["1.4 TSI", "1.5 TSI", "2.0 TDI"],
+    "Polo": ["1.6 MPI", "1.4 TSI", "1.0 MPI", "1.0 TSI"],
+    "Golf": ["1.4 TSI", "1.5 TSI", "2.0 TDI", "1.6", "2.0"],
     "Passat": ["1.4 TSI", "1.8 TSI", "2.0 TDI"],
     "Tiguan": ["1.4 TSI", "2.0 TSI", "2.0 TDI"],
     "Touareg": ["3.0 TSI", "3.0 TDI"],
@@ -302,13 +378,28 @@
     "ID.4": [],
     "ID.5": [],
     "ID. Buzz": [],
-    "Jetta": [],
+    "Jetta": ["1.4 TSI", "2.0 TSI", "2.5"],
     "Multivan": [],
     "Taos": [],
-    "T-Cross": [],
+    "T-Cross": ["1.0 TSI", "1.4 TSI"],
     "T-Roc": [],
     "Touran": [],
-    "Transporter": []
+    "Transporter": [],
+    "Gol": ["1.0", "1.0 MPI", "1.6", "1.6 MSI"],
+    "Voyage": ["1.0", "1.6"],
+    "Fox": ["1.0", "1.6"],
+    "CrossFox": ["1.6"],
+    "SpaceFox": ["1.6"],
+    "Up!": ["1.0 MPI", "1.0 TSI"],
+    "Saveiro": ["1.6"],
+    "Virtus": ["1.0 TSI", "1.4 TSI", "1.6 MSI"],
+    "Nivus": ["1.0 TSI"],
+    "Amarok": ["2.0 TDI", "3.0 V6 TDI"],
+    "Kombi": ["1.4"],
+    "Fusca": ["1.3", "1.5", "1.6"],
+    "Parati": ["1.6", "1.8", "2.0"],
+    "Santana": ["1.8", "2.0"],
+    "Brasilia": ["1.6"]
   },
   "Volvo": {
     "XC60": ["D4", "D5", "T5", "T6", "B4", "B5", "T8"],
@@ -395,7 +486,10 @@
     "Seagull": [],
     "Song Plus": [],
     "Tang": [],
-    "Yuan Plus": []
+    "Yuan Plus": [],
+    "Dolphin Mini": [],
+    "Song Pro": [],
+    "King": []
   },
   "Cadillac": {
     "ATS": [],
@@ -550,14 +644,32 @@
     "500X": [],
     "600": [],
     "Bravo": [],
-    "Doblo": [],
+    "Doblo": ["1.4", "1.8"],
     "Ducato": [],
     "Grande Punto": [],
     "Panda": [],
-    "Punto": [],
+    "Punto": ["1.4", "1.6", "1.8"],
     "Sedici": [],
     "Stilo": [],
-    "Tipo": []
+    "Tipo": [],
+    "Uno": ["1.0", "1.4"],
+    "Mobi": ["1.0"],
+    "Palio": ["1.0", "1.4", "1.6", "1.8"],
+    "Palio Weekend": ["1.4", "1.8"],
+    "Siena": ["1.0", "1.4"],
+    "Grand Siena": ["1.0", "1.4", "1.6"],
+    "Strada": ["1.0 Turbo", "1.3", "1.4"],
+    "Argo": ["1.0", "1.3", "1.8"],
+    "Cronos": ["1.0", "1.3", "1.8"],
+    "Toro": ["1.3 Turbo", "1.8", "2.0 Turbo Diesel", "2.4"],
+    "Pulse": ["1.0 Turbo", "1.3"],
+    "Fastback": ["1.0 Turbo", "1.3 Turbo"],
+    "Idea": ["1.4", "1.8"],
+    "Linea": ["1.8", "1.9"],
+    "Fiorino": ["1.4"],
+    "147": ["1.05", "1.3"],
+    "Tempra": ["2.0"],
+    "Freemont": ["2.4"]
   },
   "Genesis": {
     "G70": [],
@@ -630,14 +742,14 @@
   "Jeep": {
     "Avenger": [],
     "Cherokee": [],
-    "Commander": [],
-    "Compass": [],
+    "Commander": ["1.3 Turbo", "2.0 Turbo Diesel"],
+    "Compass": ["1.3 Turbo", "2.0", "2.0 Turbo Diesel"],
     "Gladiator": [],
     "Grand Cherokee": [],
     "Grand Wagoneer": [],
     "Liberty": [],
     "Patriot": [],
-    "Renegade": [],
+    "Renegade": ["1.3 Turbo", "1.8", "2.0 Turbo Diesel"],
     "Wagoneer": [],
     "Wrangler": []
   },
@@ -712,7 +824,8 @@
     "2500": [],
     "3500": [],
     "ProMaster": [],
-    "ProMaster City": []
+    "ProMaster City": [],
+    "Rampage": []
   },
   "Saab": {
     "900": [],
@@ -784,5 +897,14 @@
     "Газель": [],
     "Газель Next": [],
     "Соболь": []
+  },
+  "Troller": {
+    "T4": ["3.0 Diesel", "3.2 Diesel"]
+  },
+  "JAC": {
+    "J3": ["1.4"],
+    "T40": [],
+    "T50": [],
+    "E-JS1": []
   }
 }

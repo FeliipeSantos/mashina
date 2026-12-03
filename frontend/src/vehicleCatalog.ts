@@ -21,6 +21,9 @@ const aliases: Record<string, string> = {
   тойота: "Toyota",
   фольксваген: "Volkswagen",
   uaz: "УАЗ",
+  vw: "Volkswagen",
+  gm: "Chevrolet",
+  chevy: "Chevrolet",
 };
 const normalize = (value: string) => value.trim().toLocaleLowerCase();
 export function catalogMake(value: string) {

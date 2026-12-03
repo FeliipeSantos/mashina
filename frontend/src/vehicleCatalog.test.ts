@@ -32,6 +32,14 @@ describe("offline vehicle suggestions", () => {
     ).toEqual(["Особый двигатель"]);
     expect(saved[0].engine).toBe("Особый двигатель");
   });
+  it("offers common Brazilian models and brand aliases", () => {
+    expect(vehicleSuggestions("model", "Ford", "", [])).toContain("Ka");
+    expect(vehicleSuggestions("engine", "ford", "ka", [])).toContain("1.0");
+    expect(vehicleSuggestions("model", "vw", "", [])).toContain("Gol");
+    expect(vehicleSuggestions("model", "gm", "", [])).toContain("Onix");
+    expect(vehicleSuggestions("engine", "Fiat", "Strada", [])).toContain("1.3");
+    expect(vehicleSuggestions("brand", "", "", [])).toContain("Troller");
+  });
   it("offers Chrysler engines and accepts models without curated engines", () => {
     expect(vehicleSuggestions("brand", "", "", [])).toContain("Chrysler");
     expect(vehicleSuggestions("model", "крайслер", "", [])).toContain(
