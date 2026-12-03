@@ -11,7 +11,7 @@ def output_locale(value):
 
 def user_locale(store, actor):
     rows = store.query("SELECT settings FROM users WHERE id=?", (actor,))
-    return output_locale(json.loads(rows[0]["settings"]).get("locale", "ru")) if rows else "ru"
+    return output_locale(json.loads(rows[0]["settings"]).get("locale", "pt")) if rows else "en"
 
 
 def user_units(store, actor):

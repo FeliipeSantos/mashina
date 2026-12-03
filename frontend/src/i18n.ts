@@ -36,7 +36,9 @@ const listeners = new Set<() => void>();
 export function isLocale(value: unknown): value is Locale {
   return typeof value === "string" && Object.hasOwn(localeInfo, value);
 }
-let language: Locale = "ru";
+// This fork defaults to Brazilian Portuguese until the visitor or account chooses another language.
+export const defaultLocale: Locale = "pt";
+let language: Locale = defaultLocale;
 try {
   const saved = localStorage.getItem("mashina-locale");
   if (isLocale(saved)) language = saved;
@@ -71,7 +73,7 @@ function subscribe(listener: () => void) {
   };
 }
 export function useLocale() {
-  return useSyncExternalStore(subscribe, getLocale, () => "ru" as Locale);
+  return useSyncExternalStore(subscribe, getLocale, () => defaultLocale);
 }
 
 // Exact resources and parameterized server messages only. Never walk the DOM or translate user records.

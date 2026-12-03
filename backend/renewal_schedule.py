@@ -97,7 +97,7 @@ def install_renewal_calendar(app, session):
             settings = c.exec_driver_sql(
                 "SELECT settings FROM users WHERE id=?", (actor,)
             ).scalar_one()
-        russian = (json.loads(settings or "{}").get("locale") or "ru") == "ru"
+        russian = (json.loads(settings or "{}").get("locale") or "pt") == "ru"
         title = {
             "registration": "Продлить регистрацию" if russian else "Registration renewal",
             "insurance": "Продлить страховку" if russian else "Insurance renewal",

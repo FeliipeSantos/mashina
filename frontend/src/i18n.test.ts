@@ -18,8 +18,9 @@ import ts from "typescript";
 
 afterEach(() => setLocale("ru"));
 describe("interface language", () => {
-  it("supports only explicit languages and preserves default Russian", () => {
-    expect(getLocale()).toBe("ru");
+  it("supports only explicit languages and defaults to Brazilian Portuguese", () => {
+    expect(getLocale()).toBe("pt");
+    setLocale("ru");
     expect(isLocale("en")).toBe(true);
     expect(isLocale("de")).toBe(true);
     expect(isLocale("ja")).toBe(false);
